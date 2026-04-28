@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" role="img" aria-label="Digital access notes illustration">
+  <rect width="920" height="520" rx="32" fill="#eef7fb"/>
+  <circle cx="142" cy="104" r="72" fill="#d7ece6"/>
+  <circle cx="792" cy="408" r="86" fill="#dbeaf6"/>
+  <rect x="102" y="132" width="320" height="248" rx="24" fill="#ffffff" stroke="#c9dae8" stroke-width="3"/>
+  <rect x="138" y="170" width="178" height="18" rx="9" fill="#1f5f8b"/>
+  <rect x="138" y="208" width="236" height="14" rx="7" fill="#94b7ca"/>
+  <rect x="138" y="238" width="188" height="14" rx="7" fill="#bfd5df"/>
+  <rect x="138" y="286" width="96" height="54" rx="14" fill="#eaf4f2"/>
+  <rect x="252" y="286" width="96" height="54" rx="14" fill="#e9f0f8"/>
+  <rect x="454" y="98" width="244" height="324" rx="34" fill="#1f5f8b"/>
+  <rect x="480" y="132" width="192" height="250" rx="22" fill="#ffffff"/>
+  <rect x="508" y="166" width="118" height="14" rx="7" fill="#5f8f7b"/>
+  <rect x="508" y="202" width="126" height="12" rx="6" fill="#b8d2c8"/>
+  <rect x="508" y="228" width="92" height="12" rx="6" fill="#d4e5dd"/>
+  <rect x="508" y="274" width="116" height="44" rx="13" fill="#eaf4f2"/>
+  <circle cx="576" cy="402" r="9" fill="#bfd5df"/>
+  <path d="M710 162c46 16 80 58 80 108 0 63-51 114-114 114" fill="none" stroke="#5f8f7b" stroke-width="12" stroke-linecap="round"/>
+  <path d="M740 158l-34-18 14 36" fill="#5f8f7b"/>
+</svg>

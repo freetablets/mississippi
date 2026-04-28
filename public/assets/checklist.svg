@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" role="img" aria-label="Checklist illustration">
+  <rect width="920" height="520" rx="32" fill="#f5faf7"/>
+  <rect x="170" y="68" width="580" height="384" rx="28" fill="#ffffff" stroke="#c8ddd5" stroke-width="3"/>
+  <rect x="254" y="108" width="328" height="20" rx="10" fill="#1f5f8b"/>
+  <rect x="254" y="154" width="410" height="16" rx="8" fill="#c3d7e1"/>
+  <rect x="254" y="210" width="354" height="16" rx="8" fill="#c3d7e1"/>
+  <rect x="254" y="266" width="390" height="16" rx="8" fill="#c3d7e1"/>
+  <rect x="254" y="322" width="320" height="16" rx="8" fill="#c3d7e1"/>
+  <rect x="254" y="378" width="270" height="16" rx="8" fill="#c3d7e1"/>
+  <circle cx="214" cy="162" r="14" fill="#5f8f7b"/>
+  <circle cx="214" cy="218" r="14" fill="#5f8f7b"/>
+  <circle cx="214" cy="274" r="14" fill="#5f8f7b"/>
+  <circle cx="214" cy="330" r="14" fill="#5f8f7b"/>
+  <circle cx="214" cy="386" r="14" fill="#5f8f7b"/>
+  <path d="M207 160l5 5 10-13M207 216l5 5 10-13M207 272l5 5 10-13M207 328l5 5 10-13M207 384l5 5 10-13" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

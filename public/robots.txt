@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mississippi-digital-access-notes.vercel.app/sitemap.xml

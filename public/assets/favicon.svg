@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mississippi Digital Access Notes icon">
+  <rect width="64" height="64" rx="14" fill="#eaf4f2"/>
+  <path d="M18 16h28a5 5 0 0 1 5 5v22a5 5 0 0 1-5 5H18a5 5 0 0 1-5-5V21a5 5 0 0 1 5-5Z" fill="#1f5f8b"/>
+  <path d="M20 22h24v4H20v-4Zm0 8h16v4H20v-4Zm0 8h20v4H20v-4Z" fill="#ffffff"/>
+  <circle cx="47" cy="47" r="9" fill="#5f8f7b"/>
+  <path d="M43 47l3 3 6-7" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
